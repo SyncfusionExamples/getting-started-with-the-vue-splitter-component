@@ -1,6 +1,5 @@
 # Getting Started with the Vue Splitter Component
 
-**Repository Description**  
 This repository contains a quick‑start Vue sample that demonstrates how to create and configure the Syncfusion Vue Splitter component in a Vue application.
 
 A quick‑start project that helps you create and configure the Syncfusion Vue Splitter component. This project includes example code to configure core features such as resizing, collapsing, and expanding panes, as well as rendering nested splitter panes for complex layout scenarios.
